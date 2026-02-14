@@ -1,0 +1,14 @@
+D:\vs\modestov_pr13_1\modestov_pr13_1\bin\Debug\net10.0\modestov_pr13_1.exe
+D:\vs\modestov_pr13_1\modestov_pr13_1\bin\Debug\net10.0\modestov_pr13_1.deps.json
+D:\vs\modestov_pr13_1\modestov_pr13_1\bin\Debug\net10.0\modestov_pr13_1.runtimeconfig.json
+D:\vs\modestov_pr13_1\modestov_pr13_1\bin\Debug\net10.0\modestov_pr13_1.dll
+D:\vs\modestov_pr13_1\modestov_pr13_1\bin\Debug\net10.0\modestov_pr13_1.pdb
+D:\vs\modestov_pr13_1\modestov_pr13_1\obj\Debug\net10.0\modestov_pr13_1.GeneratedMSBuildEditorConfig.editorconfig
+D:\vs\modestov_pr13_1\modestov_pr13_1\obj\Debug\net10.0\modestov_pr13_1.AssemblyInfoInputs.cache
+D:\vs\modestov_pr13_1\modestov_pr13_1\obj\Debug\net10.0\modestov_pr13_1.AssemblyInfo.cs
+D:\vs\modestov_pr13_1\modestov_pr13_1\obj\Debug\net10.0\modestov_pr13_1.csproj.CoreCompileInputs.cache
+D:\vs\modestov_pr13_1\modestov_pr13_1\obj\Debug\net10.0\modestov_pr13_1.dll
+D:\vs\modestov_pr13_1\modestov_pr13_1\obj\Debug\net10.0\refint\modestov_pr13_1.dll
+D:\vs\modestov_pr13_1\modestov_pr13_1\obj\Debug\net10.0\modestov_pr13_1.pdb
+D:\vs\modestov_pr13_1\modestov_pr13_1\obj\Debug\net10.0\modestov_pr13_1.genruntimeconfig.cache
+D:\vs\modestov_pr13_1\modestov_pr13_1\obj\Debug\net10.0\ref\modestov_pr13_1.dll
